@@ -22,6 +22,8 @@ echo *.pt
 echo *.joblib
 echo *.log
 echo .env
+echo .streamlit/secrets.toml
+
 ) > .gitignore
 
 
