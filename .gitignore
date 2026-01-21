@@ -1,0 +1,25 @@
+(
+echo __pycache__/
+echo *.pyc
+echo .venv/
+echo venv/
+echo env/
+echo .ipynb_checkpoints/
+echo .DS_Store
+echo Thumbs.db
+echo .cache/
+echo outputs/
+echo results/
+echo checkpoints/
+echo models/
+echo data/
+echo datasets/
+echo *.csv
+echo *.npy
+echo *.npz
+echo *.pth
+echo *.pt
+echo *.joblib
+echo *.log
+echo .env
+) > .gitignore
